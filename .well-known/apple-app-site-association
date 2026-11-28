@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["DE6R3J42TT.com.visakanj.spendy"],
+        "components": [
+          { "/": "/plaid/*", "comment": "Plaid OAuth return (Chase, Amex)" }
+        ]
+      }
+    ]
+  }
+}
